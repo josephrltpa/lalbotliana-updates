@@ -1,7 +1,7 @@
 {
-  "version": "2.3.6",
-  "url": "https://raw.githubusercontent.com/josephrltpa/lalbotliana-updates/main/LalBotLiana-patch-2.3.6.zip",
-  "sha256": "644984951f9c479885437240fde9181907dceb0741092c03d943ec748ee72009",
-  "size": 15124676,
-  "notes": "v2.3.6 - Optional Dark Portal Pages toggle (including PO Login & dark-surface cleanup), Fast Demand fixes (full Registration ID matching for Target/Exception/Skip lists, Retry Failed row detection, active theme inheritance on new instances, visible calendar/Days icons, and updated Clear menu button), and DE2/session-expiry fixes....calome"
+  "version": "2.3.7",
+  "url": "https://raw.githubusercontent.com/josephrltpa/lalbotliana-updates/main/LalBotLiana-patch-2.3.7.zip",
+  "sha256": "e5b592e06e5a58a5b15b5bb3d816920b4aa4b5673ec327bd7353afbce7ac3ed7",
+  "size": 15131475,
+  "notes": "v2.3.7 - Seamless pre-paint Dark Portal theming (no white flash while loading), Fast Demand fixes (working 3-minute keep-alive GET ping without Date.now failure, session-expired status handling, and Retry Failed Village dropdown/reload recovery), and Allocation Delete Add Instance auto-launch fix.....calome"
 }
