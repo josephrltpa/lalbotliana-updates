@@ -1,7 +1,7 @@
 {
-  "version": "2.3.7",
-  "url": "https://raw.githubusercontent.com/josephrltpa/lalbotliana-updates/main/LalBotLiana-patch-2.3.7.zip",
-  "sha256": "e5b592e06e5a58a5b15b5bb3d816920b4aa4b5673ec327bd7353afbce7ac3ed7",
-  "size": 15131475,
-  "notes": "v2.3.7 - Seamless pre-paint Dark Portal theming (no white flash while loading), Fast Demand fixes (working 3-minute keep-alive GET ping without Date.now failure, session-expired status handling, and Retry Failed Village dropdown/reload recovery), and Allocation Delete Add Instance auto-launch fix.....calome"
+  "version": "2.3.8",
+  "url": "https://raw.githubusercontent.com/josephrltpa/lalbotliana-updates/main/LalBotLiana-patch-2.3.8.zip",
+  "sha256": "7e7f8f5bad512a4fc3482efa3ac1cfc2932332a1a4e818a95b1af526bae87c21",
+  "size": 15133260,
+  "notes": "v2.3.8 - fast demand ah fix xeuh ngai lo awm leh hram a.....calome"
 }
