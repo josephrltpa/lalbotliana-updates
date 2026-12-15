@@ -1,7 +1,7 @@
 {
-  "version": "2.3.8",
-  "url": "https://raw.githubusercontent.com/josephrltpa/lalbotliana-updates/main/LalBotLiana-patch-2.3.8.zip",
-  "sha256": "7e7f8f5bad512a4fc3482efa3ac1cfc2932332a1a4e818a95b1af526bae87c21",
-  "size": 15133260,
-  "notes": "v2.3.8 - fast demand ah fix xeuh ngai lo awm leh hram a.....calome"
+  "version": "2.3.9",
+  "url": "https://raw.githubusercontent.com/josephrltpa/lalbotliana-updates/main/LalBotLiana-patch-2.3.9.zip",
+  "sha256": "27922ea24d89ae86ed0ce74b0282b9561c8549c92cdcc4b9872b896f2a60df5f",
+  "size": 15259247,
+  "notes": "v2.3.9 - Christmas/New Year Mode added, bug fixes etc.....calome"
 }
